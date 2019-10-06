@@ -1,3 +1,7 @@
+#### *Notice*
+1. JPA가 아닌 Mybatis 사용중
+2. 전체 트랙 목록을 불러올때 AJAX(비동기 통신) 사용
+
 #### 관련 파일
 ```
 * Controller

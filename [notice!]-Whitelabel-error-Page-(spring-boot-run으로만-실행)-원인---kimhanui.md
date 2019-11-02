@@ -1,4 +1,4 @@
-iml파일 때문이 아닌것 같음.
+구조적 문제인 것 같음.
 ```
 HeadProject
   ㄴ README.md
@@ -8,7 +8,7 @@ HeadProject
         ㄴ pom.xml
         ...
 ```   
-BodyProject안에 있는 것들을 HeadProject하위로 빼내니까 WhiteLabel error Page가 안생김 
+BodyProject안에 있는 것들을 HeadProject하위로 빼내니까 WhiteLabel error Page가 안생김   
 _**구조적 문제??**_
 
 ## Hoxy.. 밖으로 이동시켰는데 jdk가 없다며

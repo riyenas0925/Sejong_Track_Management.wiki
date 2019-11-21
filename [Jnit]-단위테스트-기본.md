@@ -1,10 +1,11 @@
 # 목차
-[1. 의존성 추가(Maven)](#1.-의존성-추가(maven)---junit4기준)  
-[2. 테스트 코드 구조 (예제)](#2.-테스트-코드-구조-(예제))  
-[3. junit 어노테이션 (예제)](#3.-junit-어노테이션-(예제))  
-[4. junit assert 주요 메서드 (예제)](#4.-junit-assert-주요-메서드-(예제))    
-  
-## 1. 의존성 추가(Maven) - junit4기준
+[1. 의존성 추가(Maven)](#1-의존성-추가)  
+[2. 테스트 코드 구조 (예제)](#2-테스트-코드-구조-예제)  
+[3. junit 어노테이션 (예제)](#3-junit-어노테이션-예제)  
+[4. junit assert 주요 메서드 (예제)](#4-junit-assert-주요-메서드-예제)    
+[5. 스프링boot 에서 단위테스트](#5-스프링boot-에서-단위테스트)
+
+## 1. 의존성 추가
 ### pom.xml에 JUnit dependency추가
 ```xml
 <dependency>
@@ -156,3 +157,6 @@ assertNotNull(b1); //b1은 null이므로 틀림
 ```
 ### assertNotNull(a);
 객체 A가 null이 아님을 확인
+
+## 5. 스프링boot 에서 단위테스트
+### https://brunch.co.kr/@springboot/207

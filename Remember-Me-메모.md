@@ -14,7 +14,11 @@
 
 두개의 구현방식은 Spring security UserDetailsService을 요구한다.
 
+### 따라하기 참고자료
+> https://codevang.tistory.com/274
+
 ![image](https://user-images.githubusercontent.com/30483337/81530516-02d64700-939c-11ea-8c4e-3f575e3ef354.png)
+
 
 ### 필요
 ![image](https://user-images.githubusercontent.com/30483337/81525684-740ffd00-9390-11ea-8fbc-c4aa1859ffce.png)
